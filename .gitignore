@@ -25,6 +25,9 @@ cmake_install.cmake
 # External dependencies (clone RED4ext.SDK into deps/RED4ext.SDK or use a git submodule)
 deps/
 
+# Local helper scripts
+scripts/deploy.ps1
+
 # Runtime caches
 *.dat
 

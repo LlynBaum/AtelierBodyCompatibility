@@ -13,7 +13,6 @@ If you use dozens (or hundreds) of clothing mods with Virtual Atelier, it's easy
 - **Automatic Body Detection:** Detects your installed body mod automatically, or lets you pick your body manually in **Mod Settings**.
 - **Toggleable Feet Warnings:** Alerts you when heels or TF-specific footwear might not match your current feet setup.
 - **Store Dimming Filter:** Optionally dim incompatible (or unknown) items in Virtual Atelier stores so compatible outfits stand out.
-- **Fast Startup:** Caches scan results after the first launch so your game loads quickly even with large mod lists.
 
 ---
 
@@ -43,7 +42,7 @@ If you use dozens (or hundreds) of clothing mods with Virtual Atelier, it's easy
 - [Redscript](https://github.com/jac3km4/redscript)
 - [Virtual Atelier](https://www.nexusmods.com/cyberpunk2077/mods/2987)
 - [ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/4198), [TweakXL](https://www.nexusmods.com/cyberpunk2077/mods/4197), and [Codeware](https://www.nexusmods.com/cyberpunk2077/mods/7780)
-- [Mod Settings](https://www.nexusmods.com/cyberpunk2077/mods/4885)
+- [Mod Settings](https://www.nexusmods.com/cyberpunk2077/mods/4885) *(Optional — needed only if you want to customize settings or override your body mod in-game)*
 
 ---
 
